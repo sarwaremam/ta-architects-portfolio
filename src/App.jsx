@@ -1,4 +1,4 @@
-import StudioChatbot from "./components/studiochatbot";
+import StudioChatbot from "./components/StudioChatbot";
 import Contact from "./pages/Contact";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
