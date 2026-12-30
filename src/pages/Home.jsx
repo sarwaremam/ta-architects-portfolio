@@ -81,32 +81,48 @@ function Home() {
   return (
     <div className="website">
       <header className="navbar">
-        <Link to="/" className="brand-logo" aria-label="TA Architects & Planners">
-          <svg
-            className="brand-mark"
-            viewBox="0 0 112 52"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            aria-hidden="true"
-          >
-            {/* Geometric T */}
-            <path
-              d="M8 6H52M30 6V46"
-              stroke="currentColor"
-              strokeWidth="6.5"
-              strokeLinecap="butt"
-            />
-            {/* Geometric Λ (A without crossbar) */}
-            <path
-              d="M60 46L82 6L104 46"
-              stroke="currentColor"
-              strokeWidth="6.5"
-              strokeLinecap="butt"
-              strokeLinejoin="miter"
-            />
-          </svg>
-          <span className="brand-subtitle">Architects & Planners</span>
-        </Link>
+        <Link
+  to="/"
+  className="brand-logo brand-logo-header"
+  aria-label="TA Architects & Planners"
+>
+  <div className="brand-logo-main">
+    <svg
+      className="brand-mark"
+      viewBox="0 0 112 52"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      {/* Geometric T */}
+      <path
+        d="M8 6H52M30 6V46"
+        stroke="currentColor"
+        strokeWidth="6.5"
+        strokeLinecap="butt"
+      />
+      {/* Geometric Λ (A without crossbar) */}
+      <path
+        d="M60 46L82 6L104 46"
+        stroke="currentColor"
+        strokeWidth="6.5"
+        strokeLinecap="butt"
+        strokeLinejoin="miter"
+      />
+    </svg>
+    <span className="brand-subtitle">Architects & Planners</span>
+    <span className="brand-tagline">
+      shaping dreams with art and science
+    </span>
+  </div>
+
+  <span className="brand-divider" aria-hidden="true"></span>
+
+  <span className="header-brand-services">
+  Healthcare · Architecture · Interior · Landscape
+  </span>
+</Link>
+
 
         <nav
           className={`nav-links ${menuOpen ? "nav-open" : ""}`}
