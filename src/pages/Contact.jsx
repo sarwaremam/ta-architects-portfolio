@@ -189,6 +189,16 @@ function Contact() {
                 placeholder="your@email.com"
               />
             </div>
+            <div className="form-group">
+  <label htmlFor="phone">PHONE NUMBER</label>
+  <input
+    type="tel"
+    id="phone"
+    name="phone"
+    placeholder="+91 8114419583"
+    required
+  />
+</div>
 
             <div className="form-group">
               <label htmlFor="projectType">PROJECT TYPE</label>
